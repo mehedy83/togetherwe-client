@@ -8,7 +8,7 @@ import { useSession } from "@/lib/auth-client";
 
 export default function EventDetailsPage({ params }) {
   const { id } = use(params);
-  const { data: session } = useSession();
+  const { data: session, isPending: sessionPending } = useSession();
   const router = useRouter();
   const [event, setEvent] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -23,6 +23,7 @@ export default function EventDetailsPage({ params }) {
   }, [id]);
 
   const handleJoin = async () => {
+    if (sessionPending) return;
     if (!session?.user) {
       toast.error("Please login first to join this event");
       router.push("/login");

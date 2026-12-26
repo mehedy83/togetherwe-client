@@ -140,7 +140,7 @@ function ManageEvents() {
               <label className="form-control">
                 <span className="label-text font-semibold">Event Type</span>
                 <select name="eventType" required defaultValue={editing.eventType} className="select select-bordered w-full">
-                  {EVENT_TYPES.map((type) => (
+                  {[...new Set([editing.eventType, ...EVENT_TYPES])].map((type) => (
                     <option key={type} value={type}>{type}</option>
                   ))}
                 </select>

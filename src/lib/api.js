@@ -1,6 +1,9 @@
 import { authClient } from "./auth-client";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL;
+// Production: relative URLs go through the Next.js rewrite proxy
+// (first-party cookies). Local dev uses the local server directly.
+const envUrl = process.env.NEXT_PUBLIC_API_URL;
+const API_URL = envUrl && envUrl.includes("localhost") ? envUrl : "";
 
 // Private APIs are protected with JWT validation on the server,
 // so attach the BetterAuth JWT as a Bearer token.
