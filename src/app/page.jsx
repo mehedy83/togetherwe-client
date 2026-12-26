@@ -26,10 +26,22 @@ const features = [
 ];
 
 const gallery = [
-  { seed: "togetherwe-clothes", label: "Winter clothes distribution" },
-  { seed: "togetherwe-plant", label: "Tree plantation day" },
-  { seed: "togetherwe-clean", label: "Neighbourhood cleanup" },
-  { seed: "togetherwe-food", label: "Community food drive" },
+  {
+    src: "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800&q=80&auto=format&fit=crop",
+    label: "Winter clothes distribution",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80&auto=format&fit=crop",
+    label: "Tree plantation day",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?w=800&q=80&auto=format&fit=crop",
+    label: "Community cleanup drive",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80&auto=format&fit=crop",
+    label: "Community food drive",
+  },
 ];
 
 export default function HomePage() {
@@ -119,10 +131,10 @@ export default function HomePage() {
         </h2>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
           {gallery.map((item) => (
-            <figure key={item.seed} className="rounded-box overflow-hidden shadow">
+            <figure key={item.label} className="rounded-box overflow-hidden shadow">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`https://picsum.photos/seed/${item.seed}/600/450`}
+                src={item.src}
                 alt={item.label}
                 className="h-44 w-full object-cover"
               />
