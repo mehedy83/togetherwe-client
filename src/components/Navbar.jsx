@@ -21,8 +21,8 @@ export default function Navbar() {
   return (
     <header className="navbar bg-base-100 shadow-sm sticky top-0 z-50 px-4 lg:px-10">
       <div className="navbar-start">
-        <Link href="/" className="text-2xl font-black tracking-tight">
-          Together<span className="text-success">We</span>
+        <Link href="/" className="font-display text-2xl font-bold tracking-tight">
+          Together<span className="text-amber-600">We</span>
         </Link>
       </div>
 
@@ -61,12 +61,12 @@ export default function Navbar() {
                 <li><Link href="/joined-events">Joined Events</Link></li>
               </ul>
             </div>
-            <button type="button" className="btn btn-success text-white" onClick={handleLogout}>
+            <button type="button" className="btn bg-teal-700 hover:bg-teal-800 text-white border-none rounded-full" onClick={handleLogout}>
               Logout
             </button>
           </>
         ) : (
-          <Link href="/login" className="btn btn-success text-white">
+          <Link href="/login" className="btn bg-teal-700 hover:bg-teal-800 text-white border-none rounded-full">
             Login
           </Link>
         )}

@@ -2,15 +2,15 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 mt-16">
+    <footer className="footer sm:footer-horizontal bg-base-100 border-t border-base-300 p-10 mt-16">
       <aside>
-        <p className="text-2xl font-black">
-          Together<span className="text-success">We</span>
+        <p className="font-display text-2xl font-bold">
+          Together<span className="text-amber-600">We</span>
         </p>
         <p>
           Community service events for Dhaka and beyond.
           <br />
-          Small acts, stronger neighbourhoods.
+          Your neighbourhood, held together.
         </p>
       </aside>
       <nav>
