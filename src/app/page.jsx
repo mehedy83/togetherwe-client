@@ -24,7 +24,7 @@ const features = [
     icon: "🛠️",
     title: "Manage your events",
     text: "Your private dashboard: update or delete only the events you created.",
-    className: "bg-stone-900 text-white",
+    className: "bg-amber-600 text-white",
   },
 ];
 
@@ -73,7 +73,7 @@ export default function HomePage() {
   return (
     <div>
       {/* Banner — split hero */}
-      <section className="mx-auto max-w-6xl px-4 py-14 lg:py-20 grid gap-10 lg:grid-cols-2 items-center">
+      <section className="mx-auto max-w-4xl px-4 py-14 lg:py-20 text-center">
         <div>
           <span className="inline-block bg-amber-100 text-amber-800 font-extrabold text-[11px] tracking-[0.2em] uppercase px-3 py-1.5 rounded-full">
             Community · Care · Change
@@ -82,12 +82,12 @@ export default function HomePage() {
             Your neighbourhood,{" "}
             <em className="text-teal-700">held together</em> by helping hands.
           </h1>
-          <p className="py-6 opacity-75 leading-relaxed max-w-lg">
+          <p className="py-6 opacity-75 leading-relaxed max-w-2xl mx-auto">
             TogetherWe connects people who want to help with the events that
             need them — clothes distribution, cleanups, plantation, food
             drives and more, right where you live.
           </p>
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-3 justify-center">
             <Link
               href="/upcoming-events"
               className="btn bg-teal-700 hover:bg-teal-800 text-white border-none rounded-full px-6"
@@ -104,18 +104,6 @@ export default function HomePage() {
           <p className="mt-6 text-sm opacity-70">
             ★★★★★ Loved by volunteers across Dhaka and beyond
           </p>
-        </div>
-        <div className="relative">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1000&q=80&auto=format&fit=crop"
-            alt="Volunteers at a community food drive"
-            className="w-full h-[340px] lg:h-[420px] object-cover rounded-3xl"
-          />
-          <div className="absolute left-4 bottom-4 bg-base-100 rounded-2xl px-4 py-3 shadow-xl text-sm">
-            <b className="block">Community Food Drive</b>
-            <span className="opacity-70">📍 Mohammadpur · volunteers joined</span>
-          </div>
         </div>
       </section>
 
@@ -190,7 +178,7 @@ export default function HomePage() {
 
       {/* Newsletter (design only) */}
       <section className="mx-auto max-w-6xl px-4 py-10">
-        <div className="rounded-3xl bg-stone-900 text-white p-10 text-center">
+        <div className="rounded-3xl bg-teal-800 text-white p-10 text-center">
           <h2 className="font-display text-3xl tracking-tight">
             Never miss a chance to help
           </h2>
