@@ -1,6 +1,6 @@
 # TogetherWe
 
-**Live site:** _add your deployed client URL here before submission_
+**Live site:** https://togetherwe-nu.vercel.app
 
 TogetherWe is a Social Development Events Platform where users can create,
 join, and track community service events in their local area — winter clothes
